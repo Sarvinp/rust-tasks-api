@@ -1,0 +1,11 @@
+# Build artifacts
+/target
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

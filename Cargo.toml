@@ -1,0 +1,18 @@
+[package]
+name = "rust-tasks-api"
+version = "0.1.0"
+edition = "2021"
+description = "A minimal REST task-management API demonstrating idiomatic Rust: axum web framework, shared-state concurrency with Arc<RwLock>, typed errors, and unit testing."
+license = "MIT"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+# integration tests use the same deps via the lib target
+
+[profile.release]
+opt-level = 3
